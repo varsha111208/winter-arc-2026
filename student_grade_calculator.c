@@ -20,6 +20,10 @@ int main() {
     printf("\nStudent Name: %s\n", name);
     printf("Total Marks: %d\n", total);
     printf("Average: %.2f\n", average);
+if (average >= 90) printf("Grade: A\n");
+    else if (average >= 75) printf("Grade: B\n");
+    else if (average >= 50) printf("Grade: C\n");
+    else printf("Grade: F\n
 
     return 0;
 }
